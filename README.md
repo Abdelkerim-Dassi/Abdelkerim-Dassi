@@ -18,8 +18,8 @@ That code is private. The projects below are public.
 
 | Project | What it does | Built with |
 |---|---|---|
-| [TripCorrect](https://github.com/Abdelkerim-Dassi/trip-planner-Agent) ([live](https://reeltrip.onrender.com), [sample report](https://reeltrip.onrender.com/c/example)) | Checks AI-written trip plans against the map: places that don't exist, the wrong city, sights closed that day | Python, FastAPI, MCP server |
-| [Qirat](https://github.com/Abdelkerim-Dassi/signal-desk) ([live](https://qirat.tn)) | Teaches crypto risk to beginners in Arabic, English and French, with a chat grounded in live data | FastAPI, React, Redis |
+| [TripCorrect](https://github.com/Abdelkerim-Dassi/tripcorrect) ([live](https://reeltrip.onrender.com), [sample report](https://reeltrip.onrender.com/c/example)) | Checks AI-written trip plans against the map: places that don't exist, the wrong city, sights closed that day | Python, FastAPI, MCP server |
+| [Qirat](https://github.com/Abdelkerim-Dassi/qirat) ([live](https://qirat.tn)) | Teaches crypto risk to beginners in Arabic, English and French, with a chat grounded in live data | FastAPI, React, Redis |
 | [MCP server in Java](https://github.com/Abdelkerim-Dassi/MCP-SpringAI) | A time tool where the LLM finds the place and plain code computes the time | Spring AI, Spring Boot |
 | [Local RAG in Java](https://github.com/Abdelkerim-Dassi/RAG-SpringAI) | Answers questions about a PDF and shows the chunks and scores behind each answer | Spring AI, Ollama, Weaviate |
 
